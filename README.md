@@ -6,7 +6,7 @@ Built by **Narendra**.
 
 ## Live demo
 
-https://muse.ai/s/safarsetu-qj7sx09l9fgxm/GOLa_wEM9auaQQUwYQbnPi6L1I3fyAuG6UpLL6L43eM
+https://narendrarawat1023.github.io/safarsetu/
 
 ## Problem
 
